@@ -20,3 +20,7 @@ The goals are to:
 - Scikit-Learn
 - Tableau (or Power BI)
 - GitHub
+
+## Documentation
+
+- [Architecture Decision Record (Database & Clinical Design Rationale)](docs/architecture_decisions.md)
